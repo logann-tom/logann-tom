@@ -1,4 +1,10 @@
-## Hi there 👋
+# Logan Tom
+he/him
+
+- 🎓**University:** Northeastern University
+- 🖥️**Major:** Computer Science
+- 🖱️**Programming Languages:** Java, Python, C++, Javascript
+- 📞**Contact Me:** [Linkedin](https://www.linkedin.com/in/logan-tom/)
 
 <!--
 **logann-tom/logann-tom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
